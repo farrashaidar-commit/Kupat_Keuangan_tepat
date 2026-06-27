@@ -1,0 +1,30 @@
+# Kupat (Keuangan Tepat) Implementation Task List
+
+- [/] Project Setup
+    - [ ] Initialize Vite + React (TypeScript)
+    - [ ] Install dependencies (Tailwind, Radix UI, Lucide, etc.)
+    - [ ] Configure Tailwind CSS and Shadcn UI
+    - [ ] Set up project structure (folders)
+- [ ] Core UI System
+    - [ ] Theme Configuration (Colors, Typography)
+    - [ ] Layout Components (Sidebar, Navbar)
+    - [ ] Shared Components (Buttons, Cards, Inputs, etc.)
+- [ ] Authentication Pages
+    - [ ] Login Page
+    - [ ] Register Page
+    - [ ] Forgot Password Page
+- [ ] Main Application Pages
+    - [ ] Dashboard (with widgets)
+    - [ ] Wallets
+    - [ ] Transactions
+    - [ ] Categories
+    - [ ] Budgets
+    - [ ] Savings Goals
+    - [ ] Analytics & Reports
+    - [ ] Notifications
+    - [ ] User Profile & Settings
+- [ ] Polish & Verification
+    - [ ] Animations with Framer Motion
+    - [ ] Dark Mode support
+    - [ ] Responsive testing
+    - [ ] Final accessibility check
